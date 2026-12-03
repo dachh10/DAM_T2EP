@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CryoCustody compact emblem — REGISTROOPENCODE / REGISTROOPENCODE1 artboards.
+  Converted 1:1 from the inline SVG (viewBox 0 0 24 24) of the register hero.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="28dp"
+    android:height="28dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Shield body with translucent white fill -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.15"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M12,22s8,-4 8,-10V5l-8,-3 -8,3v7c0,6 8,10 8,10z" />
+
+    <!-- Mint cryo cross -->
+    <path
+        android:strokeColor="#FF8DF5E4"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M12,7v10M7,12h10" />
+
+    <!-- Core node -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M12,12m-1.5,0a1.5,1.5 0 1,0 3,0a1.5,1.5 0 1,0 -3,0" />
+</vector>

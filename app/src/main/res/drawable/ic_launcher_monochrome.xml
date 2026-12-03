@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CryoCustody launcher icon — monochrome (themed icon) layer.
+
+  Shield silhouette with the medical cross cut out via `evenOdd`, so Android can
+  tint the mark with the user's wallpaper palette without losing the cross.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="0.95"
+        android:scaleY="0.95"
+        android:translateX="16"
+        android:translateY="17">
+        <path
+            android:fillColor="#FF000000"
+            android:fillType="evenOdd"
+            android:pathData="M14,16C14,11.58 17.58,8 22,8L54,8C58.42,8 62,11.58 62,16C62,50 38,66 38,66C38,66 14,50 14,16Z M34,22H42V32H52V40H42V50H34V40H24V32H34V22Z" />
+    </group>
+</vector>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android (pre-Compose) theme.
+
+    Kept as the platform Material theme because the whole UI is drawn by
+    Compose (CryoCustodyTheme). Its only job is to paint the window background
+    in the brand surface colour so there is no white flash before Compose mounts.
+-->
+<resources>
+
+    <style name="Theme.DAM_T2EP" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/cryo_surface</item>
+    </style>
+</resources>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    XML-side colour tokens for CryoCustody.
+    Used only by the Android theme (window background, system bars).
+    The Compose palette lives in ui/theme/Color.kt.
+-->
+<resources>
+    <!-- Brand core -->
+    <color name="cryo_medical_blue">#FF0B5FA5</color>
+    <color name="cryo_clinical_teal">#FF00897B</color>
+
+    <!-- Surfaces -->
+    <color name="cryo_surface">#FFF9F9FC</color>
+    <color name="cryo_sterile_white">#FFFFFFFF</color>
+    <color name="cryo_on_surface">#FF1A1C1E</color>
+
+    <!-- Neutrals -->
+    <color name="cryo_black">#FF000000</color>
+    <color name="cryo_white">#FFFFFFFF</color>
+</resources>

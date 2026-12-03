@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CryoCustody hero emblem — LOGINOPENCODE / LOGINOPENCODE1-4 artboards.
+  Converted 1:1 from the inline SVG (viewBox 0 0 72 72) of the login hero.
+  The artboard draws the "snowflake lattice" with stroke-dasharray="2 4";
+  VectorDrawable has no dash-array attribute, so the dashes are emitted as
+  explicit segments with the same 2-on / 4-off period and round caps.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="72"
+    android:viewportHeight="72">
+
+    <!-- Shield body fill (fill-opacity 0.12) -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillAlpha="0.12"
+        android:pathData="M36,6C23,6 15,13 15,25C15,44 31,59 36,63C41,59 57,44 57,25C57,13 49,6 36,6Z" />
+
+    <!-- Shield contour -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M36,7C24.5,7 16.5,13.5 16.5,25C16.5,43 31.5,57.5 36,61.5C40.5,57.5 55.5,43 55.5,25C55.5,13.5 47.5,7 36,7Z" />
+
+    <!-- Medical cross -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineCap="round"
+        android:pathData="M36,18V44M23,31H49" />
+
+    <!-- Dashed cryo lattice, line 1: (27,22) -> (45,40) -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M27,22L28.41,23.41M31.24,26.24L32.66,27.66M35.49,30.49L36.9,31.9M39.73,34.73L41.14,36.14M43.97,38.97L45,40" />
+
+    <!-- Dashed cryo lattice, line 2: (45,22) -> (27,40) -->
+    <path
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:pathData="M45,22L43.59,23.41M40.76,26.24L39.34,27.66M36.51,30.49L35.1,31.9M32.27,34.73L30.86,36.14M28.03,38.97L27,40" />
+
+    <!-- Snowflake crystal branch tips -->
+    <path android:fillColor="#FFFFFFFF" android:pathData="M36,18m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M36,44m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M23,31m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+    <path android:fillColor="#FFFFFFFF" android:pathData="M49,31m-2,0a2,2 0 1,0 4,0a2,2 0 1,0 -4,0" />
+
+    <!-- Mint custody location pin accent (translate(32,27)) -->
+    <group
+        android:translateX="32"
+        android:translateY="27">
+        <path
+            android:fillColor="#FF8DF5E4"
+            android:pathData="M4,0C1.79,0 0,1.79 0,4C0,7 4,11 4,11C4,11 8,7 8,4C8,1.79 6.21,0 4,0ZM4,5.5C3.17,5.5 2.5,4.83 2.5,4C2.5,3.17 3.17,2.5 4,2.5C4.83,2.5 5.5,3.17 5.5,4C5.5,4.83 4.83,5.5 4,5.5Z" />
+    </group>
+</vector>

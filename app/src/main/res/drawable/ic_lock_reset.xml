@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Material Symbols "lock_reset" — left glyph of the "Confirmar contraseña" field
+  in the REGISTROOPENCODE artboard.
+
+  Note: the REGISTROOPENCODE1 (error) artboard renders this same field with a
+  plain "lock" glyph instead, so the two source boards disagree. The design-state
+  board (the canonical one) wins here.
+
+  A lock whose body carries a counter-clockwise reset arc. Hand-drawn on a 24dp
+  viewport because the project ships no Material Symbols asset.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Reset indicator: quarter arc in the upper-left quadrant -->
+    <path
+        android:strokeColor="#FF727782"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M3.6,9.2 A9,9 0 0 0 9.2,3.6" />
+
+    <!-- Arrow tip closing that arc -->
+    <path
+        android:fillColor="#FF727782"
+        android:pathData="M8.4,2.0 L11.6,3.6 L8.4,5.2 Z" />
+
+    <!-- Shackle -->
+    <path
+        android:strokeColor="#FF727782"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:pathData="M8,11 V8 a4,4 0 0 1 8,0 V11" />
+
+    <!-- Body -->
+    <path
+        android:strokeColor="#FF727782"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:pathData="M6.2,11 h11.6 a1.6,1.6 0 0 1 1.6,1.6 v5.2 a1.6,1.6 0 0 1 -1.6,1.6 h-11.6 a1.6,1.6 0 0 1 -1.6,-1.6 v-5.2 a1.6,1.6 0 0 1 1.6,-1.6 z" />
+
+    <!-- Keyhole stem -->
+    <path
+        android:strokeColor="#FF727782"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:pathData="M12,14 v2.2" />
+</vector>

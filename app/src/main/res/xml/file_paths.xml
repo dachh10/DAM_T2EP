@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Evidencia (fotos, videos y firmas) en el almacenamiento interno privado. -->
+    <files-path name="evidence" path="evidence/" />
+    <cache-path name="evidence_cache" path="evidence/" />
+    <!-- Reportes PDF en el almacenamiento externo propio de la app. -->
+    <external-files-path name="reports" path="reports/" />
+    <!-- Fallback de reportes cuando el almacenamiento externo no está disponible. -->
+    <files-path name="internal_reports" path="reports/" />
+</paths>

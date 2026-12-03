@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  CryoCustody launcher icon — foreground layer.
+
+  The official brand symbol (white shield + blue cross + snowflake + teal geo-pin),
+  the same artwork as `ic_cryo_shield_solid` (SPLASHOPENCODE hero) and
+  `cryo_symbol`. The group scales it to 0.95 and re-centres the mark on (54,54)
+  so the whole drawing — including the pin tail — stays inside the adaptive-icon
+  safe zone (the central 66x66dp).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="0.95"
+        android:scaleY="0.95"
+        android:translateX="16"
+        android:translateY="17">
+
+        <!-- White shield base -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M14,16C14,11.58 17.58,8 22,8L54,8C58.42,8 62,11.58 62,16C62,50 38,66 38,66C38,66 14,50 14,16Z" />
+
+        <!-- Medical cross in primary blue -->
+        <path
+            android:fillColor="#FF0B5FA5"
+            android:pathData="M34,22H42V32H52V40H42V50H34V40H24V32H34V22Z" />
+
+        <!-- Snowflake core -->
+        <path
+            android:fillColor="#FFFFFFFF"
+            android:pathData="M38,36m-3.5,0a3.5,3.5 0 1,0 7,0a3.5,3.5 0 1,0 -7,0" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="1.3"
+            android:strokeLineCap="round"
+            android:pathData="M38,30V42M32,36H44" />
+        <path
+            android:strokeColor="#FFFFFFFF"
+            android:strokeWidth="1"
+            android:strokeLineCap="round"
+            android:pathData="M33.8,31.8L42.2,40.2M33.8,40.2L42.2,31.8" />
+
+        <!-- Geolocation security pin overlay (translate(46,44)) -->
+        <group
+            android:translateX="46"
+            android:translateY="44">
+            <path
+                android:fillColor="#FF00897B"
+                android:strokeColor="#FF0B5FA5"
+                android:strokeWidth="2"
+                android:pathData="M10,0C4.48,0 0,4.48 0,10C0,17 10,26 10,26C10,26 20,17 20,10C20,4.48 15.52,0 10,0Z" />
+            <path
+                android:fillColor="#FFFFFFFF"
+                android:pathData="M10,9.5m-3.2,0a3.2,3.2 0 1,0 6.4,0a3.2,3.2 0 1,0 -6.4,0" />
+        </group>
+    </group>
+</vector>
